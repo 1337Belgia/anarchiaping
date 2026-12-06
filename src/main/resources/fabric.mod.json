@@ -1,0 +1,25 @@
+﻿{
+    "schemaVersion":  1,
+    "id":  "anarchiaping",
+    "version":  "1.0.0",
+    "name":  "Anarchia Ping",
+    "description":  "Znaczniki ekipy na HUD przez wlasny serwer relay.",
+    "authors":  [
+                    "Antek"
+                ],
+    "environment":  "client",
+    "entrypoints":  {
+                        "client":  [
+                                       "pl.antke.anarchiaping.AnarchiaPing"
+                                   ]
+                    },
+    "mixins":  [
+                   "anarchiaping.mixins.json"
+               ],
+    "depends":  {
+                    "fabricloader":  "\u003e=0.18.1",
+                    "minecraft":  "~1.21.4",
+                    "java":  "\u003e=21",
+                    "fabric-api":  "*"
+                }
+}
